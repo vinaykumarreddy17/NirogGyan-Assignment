@@ -1,0 +1,47 @@
+.doctor-card {
+  border: 1px solid #e5e7eb;
+  padding: 1rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  transition: background 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+  background: #fff;
+}
+
+.doctor-card:hover {
+  background: #f3f4f6;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+}
+
+.doctor-card img {
+  height: 8rem;
+  width: 8rem;
+  border-radius: 9999px;
+  display: block;
+  margin: 0 auto;
+}
+
+.doctor-card .doctor-name {
+  text-align: center;
+  font-weight: bold;
+  margin-top: 0.5rem;
+}
+
+.doctor-card .doctor-specialization {
+  text-align: center;
+  color: #6b7280;
+}
+
+.doctor-card .doctor-status {
+  text-align: center;
+  margin-top: 0.25rem;
+  font-weight: 500;
+}
+
+.doctor-card .doctor-status.available {
+  color: #16a34a;
+}
+
+.doctor-card .doctor-status.unavailable {
+  color: #dc2626;
+}

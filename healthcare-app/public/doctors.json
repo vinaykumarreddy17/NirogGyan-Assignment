@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Asha Patel",
+    "specialization": "Cardiologist",
+    "image": "/doctor1.jpg",
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "Dr. Ravi Verma",
+    "specialization": "Dermatologist",
+    "image": "/doctor2.jpg",
+    "available": false
+  },
+  {
+    "id": 3,
+    "name": "Dr. Meera Singh",
+    "specialization": "Pediatrician",
+    "image": "/doctor3.jpg",
+    "available": true
+  },
+  {
+    "id": 4,
+    "name": "Dr. Arjun Sharma",
+    "specialization": "Orthopedic",
+    "image": "/doctor4.jpg",
+    "available": true
+  },
+  {
+    "id": 5,
+    "name": "Dr. Priya Nair",
+    "specialization": "Gynecologist",
+    "image": "/doctor5.jpg",
+    "available": false
+  },
+  {
+    "id": 6,
+    "name": "Dr. Sanjay Gupta",
+    "specialization": "Neurologist",
+    "image": "/doctor6.jpg",
+    "available": true
+  },
+  {
+    "id": 7,
+    "name": "Dr. Kavita Joshi",
+    "specialization": "Psychiatrist",
+    "image": "/doctor7.jpg",
+    "available": false
+  },
+  {
+    "id": 8,
+    "name": "Dr. Rohit Menon",
+    "specialization": "ENT Specialist",
+    "image": "/doctor8.jpg",
+    "available": true
+  },
+  {
+    "id": 9,
+    "name": "Dr. Sneha Desai",
+    "specialization": "Ophthalmologist",
+    "image": "/doctor9.jpg",
+    "available": true
+  },
+  {
+    "id": 10,
+    "name": "Dr. Vikram Rao",
+    "specialization": "General Physician",
+    "image": "/doctor10.jpg",
+    "available": false
+  }
+]

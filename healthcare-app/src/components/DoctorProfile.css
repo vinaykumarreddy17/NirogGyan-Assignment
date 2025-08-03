@@ -1,0 +1,42 @@
+.doctor-profile {
+  padding: 2rem;
+  max-width: 32rem;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+}
+
+.doctor-profile img {
+  width: 10rem;
+  height: 10rem;
+  border-radius: 9999px;
+  display: block;
+  margin: 0 auto;
+}
+
+.doctor-profile .doctor-name {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+.doctor-profile .doctor-specialization {
+  text-align: center;
+  color: #6b7280;
+}
+
+.doctor-profile .doctor-status {
+  text-align: center;
+  margin-top: 0.5rem;
+  font-size: 1rem;
+}
+
+.doctor-profile .doctor-status.available {
+  color: #16a34a;
+}
+
+.doctor-profile .doctor-status.unavailable {
+  color: #dc2626;
+}
